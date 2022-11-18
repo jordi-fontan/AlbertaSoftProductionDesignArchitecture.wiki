@@ -2,33 +2,32 @@ Welcome to the AlbertaSoftProductionDesignArchitecture wiki!
 Software Processes and Agile Practices | 5
 Module 1: Introduction to Processes
 Processes and Practices
-The Importance of a Process
+
+Upon completion of this module, you will be able to:
+
+- Summarize the concept of a process.
+- Define the process terms: life cycle, phase, activity, task, work product, resource, and role.
+- Understand the hierarchical relationships of: processes, phases, activities, and tasks.
+- Differentiate between how tasks consume, use, and produce resources and work products.
+-  Determine how practices align with a process.
+- Define and identify a practice and a methodology.
+- Summarize key software engineering activities.
+- Recognize the inputs and outputs of each activity.
+- Summarize the phases of an example software engineering process.
+-  Identify the software engineering activities in each phase.
+- Define project management tasks and activities that are ongoing throughout all phases: risk
+management, performing estimation, and allocating resources.
+-  Understand the differences between expressing, gathering, and eliciting requirements.
+
+
+[The Importance of a Process](https://github.com/jordi-fontan/AlbertaSoftProductionDesignArchitecture/wiki/The-Importance-of-a-Process)
 
 Life Cycles and Sub-Processes
 
-A software life cycle process refers to a process that covers the entire spectrum of software
-development, from the product’s initial conception to its eventual retirement. A life cycle process is an
-all-encompassing approach to software development, which may include sub-processes for major
-releases and product evolution. Of particular interest for this course is building a new product, which
-requires a process that organizes how to get the product from an idea in the client’s mind to working
-Upon completion of this module, you will be able to:
- Summarize the concept of a process.
- Define the process terms: life cycle, phase, activity, task, work product, resource, and role.
- Understand the hierarchical relationships of: processes, phases, activities, and tasks.
- Differentiate between how tasks consume, use, and produce resources and work products.
- Determine how practices align with a process.
- Define and identify a practice and a methodology.
- Summarize key software engineering activities.
- Recognize the inputs and outputs of each activity.
- Summarize the phases of an example software engineering process.
- Identify the software engineering activities in each phase.
- Define project management tasks and activities that are ongoing throughout all phases: risk
-management, performing estimation, and allocating resources.
- Understand the differences between expressing, gathering, and eliciting requirements.
-Software Processes and Agile Practices | 6
-software that an end-user experiences. The software life cycle processes presented in this course will
-focus on this software development problem.
+
+
 Processes and Phases
+
 As noted before, a process is divided into multiple phases. For example, the phases of a process to
 create a software product may be:
  Specification
